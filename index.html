@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="クリエイティブ・デベロッパーのポートフォリオサイトです。モダンなWeb技術を用いた制作物とスキルをご紹介します。">
+  <title>Developer Portfolio | Modern & Creative</title>
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Noto+Sans+JP:wght@300;400;700&display=swap" rel="stylesheet">
+  
+  <!-- CSS Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="dark-theme">
+  <!-- Dynamic Gradient Background Background Glows -->
+  <div class="glow-bg">
+    <div class="glow-orb orb-1"></div>
+    <div class="glow-orb orb-2"></div>
+  </div>
+
+  <!-- Header Navigation -->
+  <header id="header" class="glass-nav">
+    <div class="nav-container">
+      <a href="#" class="logo" id="logo-link">PORTFOLIO.</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="#about" class="nav-link" id="link-about">About</a></li>
+          <li><a href="#skills" class="nav-link" id="link-skills">Skills</a></li>
+          <li><a href="#projects" class="nav-link" id="link-projects">Projects</a></li>
+          <li><a href="#experience" class="nav-link" id="link-experience">Experience</a></li>
+          <li><a href="#contact" class="nav-link" id="link-contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <button id="theme-toggle" class="theme-btn" aria-label="テーマの切り替え">
+          <!-- Moon Icon (Dark Mode) -->
+          <svg class="icon-moon" viewBox="0 0 24 24" width="24" height="24">
+            <path fill="currentColor" d="M12 3a9 9 0 1 0 9 9c0-.46-.04-.92-.1-1.36a5.38 5.38 0 0 1-4.4 2.26 5.4 5.4 0 0 1-5.4-5.4c0-1.81 1-3.39 2.26-4.4-.44-.06-.9-.1-1.36-.1z"/>
+          </svg>
+          <!-- Sun Icon (Light Mode) -->
+          <svg class="icon-sun" viewBox="0 0 24 24" width="24" height="24" style="display: none;">
+            <circle cx="12" cy="12" r="5" fill="currentColor"/>
+            <path fill="currentColor" d="M12 1v2M12 21v2M4.22 4.22l1.42 1.42M18.36 18.36l1.42 1.42M1 12h2M21 12h2M4.22 19.78l1.42-1.42M18.36 5.64l1.42-1.42"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section id="hero" class="section hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="badge fade-in">Available for Freelance</div>
+          <h1 class="hero-title fade-in">
+            こんにちは、<br>
+            <span class="gradient-text">Creative Developer</span> です。
+          </h1>
+          <p class="hero-subtitle fade-in">
+            モダンなテクノロジーと洗練されたデザイン表現を融合させ、ユーザーの心を動かすデジタルプロダクトを構築します。
+          </p>
+          <div class="hero-cta fade-in">
+            <a href="#projects" class="btn btn-primary" id="btn-view-work">View Works</a>
+            <a href="#contact" class="btn btn-outline" id="btn-let-talk">Let's Talk</a>
+          </div>
+        </div>
+        <div class="hero-image-container fade-in">
+          <div class="image-border-glow">
+            <img src="assets/profile.png" alt="Developer Avatar" class="profile-img" id="profile-avatar-img">
+          </div>
+        </div>
+      </div>
+      <div class="scroll-indicator">
+        <span class="mouse-icon">
+          <span class="wheel"></span>
+        </span>
+        <span class="scroll-text">Scroll Down</span>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section about-section">
+      <div class="section-title-wrap">
+        <span class="section-num">01.</span>
+        <h2 class="section-title">About Me</h2>
+      </div>
+      <div class="about-container">
+        <div class="about-text">
+          <p>
+            デザインとロジックの境界線をなくすことを目指し、インタラクティブで洗練されたインターフェース構築を得意としています。常に最新のWebトレンドや技術スタックに挑戦し、単に動くだけでなく、アクセシビリティやパフォーマンス、ユーザー体験（UX）を第一に置いた実装を行っています。
+          </p>
+          <p>
+            現在は、フロントエンドの高度なアニメーション、レスポンシブデザインの最適化、およびSPA（Single Page Application）開発に情熱を注いでいます。
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section skills-section">
+      <div class="section-title-wrap">
+        <span class="section-num">02.</span>
+        <h2 class="section-title">My Skills</h2>
+      </div>
+      <div class="skills-container">
+        <div class="skills-filter">
+          <button class="filter-btn active" data-category="all" id="btn-skill-all">All</button>
+          <button class="filter-btn" data-category="frontend" id="btn-skill-fe">Frontend</button>
+          <button class="filter-btn" data-category="backend" id="btn-skill-be">Backend</button>
+          <button class="filter-btn" data-category="tools" id="btn-skill-tools">Design / Tools</button>
+        </div>
+        <div class="skills-grid">
+          <!-- Frontend Skills -->
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-info">
+              <span class="skill-name">HTML5 / CSS3</span>
+              <span class="skill-percentage">95%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" style="width: 95%"></div></div>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-info">
+              <span class="skill-name">JavaScript (ES6+)</span>
+              <span class="skill-percentage">90%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" style="width: 90%"></div></div>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <div class="skill-info">
+              <span class="skill-name">React / Next.js</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+          </div>
+          <!-- Backend Skills -->
+          <div class="skill-card" data-category="backend">
+            <div class="skill-info">
+              <span class="skill-name">Node.js / Express</span>
+              <span class="skill-percentage">75%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" style="width: 75%"></div></div>
+          </div>
+          <div class="skill-card" data-category="backend">
+            <div class="skill-info">
+              <span class="skill-name">RESTful APIs</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+          </div>
+          <!-- Tools / Design -->
+          <div class="skill-card" data-category="tools">
+            <div class="skill-info">
+              <span class="skill-name">Git / GitHub</span>
+              <span class="skill-percentage">85%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" style="width: 85%"></div></div>
+          </div>
+          <div class="skill-card" data-category="tools">
+            <div class="skill-info">
+              <span class="skill-name">Figma</span>
+              <span class="skill-percentage">80%</span>
+            </div>
+            <div class="skill-bar"><div class="skill-progress" style="width: 80%"></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section projects-section">
+      <div class="section-title-wrap">
+        <span class="section-num">03.</span>
+        <h2 class="section-title">Featured Projects</h2>
+      </div>
+      <div class="projects-grid">
+        <!-- Project 1 -->
+        <article class="project-card" id="project-card-1">
+          <div class="project-img-container">
+            <img src="assets/project1.png" alt="Dashboard Project Mockup" class="project-img">
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="リポジトリを見る">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                  <path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">Frontend & Design</span>
+            <h3 class="project-name">Analytics Dashboard</h3>
+            <p class="project-desc">データ可視化とUIに徹底的にこだわった、モダンなダッシュボードアプリケーション。ダークテーマ対応。</p>
+            <div class="project-tech">
+              <span>React</span>
+              <span>Chart.js</span>
+              <span>CSS Modules</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="project-card" id="project-card-2">
+          <div class="project-img-container">
+            <img src="assets/project2.png" alt="Mobile App Mockup" class="project-img">
+            <div class="project-overlay">
+              <a href="#" class="project-link" aria-label="リポジトリを見る">
+                <svg viewBox="0 0 24 24" width="24" height="24">
+                  <path fill="currentColor" d="M12 2A10 10 0 0 0 2 12c0 4.42 2.87 8.17 6.84 9.5.5.08.66-.23.66-.5v-1.69c-2.77.6-3.36-1.34-3.36-1.34-.46-1.16-1.11-1.47-1.11-1.47-.9-.62.07-.6.07-.6 1 .07 1.53 1.03 1.53 1.03.9 1.52 2.34 1.07 2.91.83.09-.65.35-1.09.63-1.34-2.22-.25-4.55-1.11-4.55-4.92 0-1.11.38-2 1.03-2.71-.1-.25-.45-1.29.1-2.64 0 0 .84-.27 2.75 1.02.79-.22 1.65-.33 2.5-.33.85 0 1.71.11 2.5.33 1.91-1.29 2.75-1.02 2.75-1.02.55 1.35.2 2.39.1 2.64.65.71 1.03 1.6 1.03 2.71 0 3.82-2.34 4.66-4.57 4.91.36.31.69.92.69 1.85V21c0 .27.16.59.67.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2z"/>
+                </svg>
+              </a>
+            </div>
+          </div>
+          <div class="project-info">
+            <span class="project-tag">UI/UX Concept</span>
+            <h3 class="project-name">Smart Fintech Interface</h3>
+            <p class="project-desc">直感的な資金移動とパーソナライズされた家計分析を提供する、洗練されたモバイルアプリコンセプトデザイン。</p>
+            <div class="project-tech">
+              <span>Figma</span>
+              <span>Claymorphism</span>
+              <span>WebAnimations API</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="section experience-section">
+      <div class="section-title-wrap">
+        <span class="section-num">04.</span>
+        <h2 class="section-title">My Journey</h2>
+      </div>
+      <div class="timeline">
+        <div class="timeline-item" id="timeline-item-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2024 - Present</div>
+          <div class="timeline-content">
+            <h3>Freelance Frontend Engineer</h3>
+            <p>様々なスタートアップや個人クライアントから、デザイン性の高いWebサービスおよびランディングページの設計・実装を受託。パフォーマンス最適化にも注力。</p>
+          </div>
+        </div>
+        <div class="timeline-item" id="timeline-item-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-date">2022 - 2024</div>
+          <div class="timeline-content">
+            <h3>Web Designer & Developer</h3>
+            <p>デジタルエージェンシーにて、ブランドサイトのデザインからコーディングまで一貫して担当。UI/UX設計とインタラクティブアニメーションを統合。</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section contact-section">
+      <div class="section-title-wrap">
+        <span class="section-num">05.</span>
+        <h2 class="section-title">Get In Touch</h2>
+      </div>
+      <div class="contact-container">
+        <div class="contact-info">
+          <h3>お気軽にご相談ください</h3>
+          <p>新しいプロジェクトのアイデア、協業の提案、または単純な挨拶でも歓迎します。下記のフォームよりメッセージをお送りください。</p>
+          <div class="contact-details">
+            <div class="detail-item">
+              <span class="detail-icon">✉</span>
+              <span class="detail-val">hello@example.com</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact-form" id="portfolio-contact-form">
+          <div class="form-group">
+            <label for="form-name">お名前</label>
+            <input type="text" id="form-name" placeholder="Name" required>
+          </div>
+          <div class="form-group">
+            <label for="form-email">メールアドレス</label>
+            <input type="email" id="form-email" placeholder="Email" required>
+          </div>
+          <div class="form-group">
+            <label for="form-message">メッセージ</label>
+            <textarea id="form-message" rows="5" placeholder="Your Message" required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block" id="form-submit-btn">Send Message</button>
+          <div id="form-status" class="form-status" style="display: none;"></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="glass-footer">
+    <div class="footer-container">
+      <p>&copy; 2026 Developer Portfolio. All rights reserved.</p>
+      <div class="social-links">
+        <a href="#" aria-label="GitHub">GitHub</a>
+        <a href="#" aria-label="Twitter">Twitter</a>
+        <a href="#" aria-label="LinkedIn">LinkedIn</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- JS Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
